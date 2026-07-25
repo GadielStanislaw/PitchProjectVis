@@ -1,0 +1,13 @@
+algorithm,family,type,operation,cycles_per_op,ops_per_sec,source
+ML-KEM-768,pq,KEM,keygen,38175.0,78585.5,"liboqs continuous benchmarking, run 2026-07-16 (x86_64 GitHub Actions runner); ops/sec estimated at 3.0 GHz"
+ML-KEM-768,pq,KEM,encaps,39570.0,75815.0,"liboqs continuous benchmarking, run 2026-07-16 (x86_64 GitHub Actions runner); ops/sec estimated at 3.0 GHz"
+ML-KEM-768,pq,KEM,decaps,46704.0,64234.3,"liboqs continuous benchmarking, run 2026-07-16 (x86_64 GitHub Actions runner); ops/sec estimated at 3.0 GHz"
+ML-DSA-65,pq,signature,keygen,140078.0,21416.6,"liboqs continuous benchmarking, run 2026-07-16 (x86_64 GitHub Actions runner); ops/sec estimated at 3.0 GHz"
+ML-DSA-65,pq,signature,sign,339444.0,8838.0,"liboqs continuous benchmarking, run 2026-07-16 (x86_64 GitHub Actions runner); ops/sec estimated at 3.0 GHz"
+ML-DSA-65,pq,signature,verify,132918.0,22570.3,"liboqs continuous benchmarking, run 2026-07-16 (x86_64 GitHub Actions runner); ops/sec estimated at 3.0 GHz"
+Falcon-512,pq,signature,keygen,16795226.0,178.6,"liboqs continuous benchmarking, run 2026-07-16 (x86_64 GitHub Actions runner); ops/sec estimated at 3.0 GHz"
+Falcon-512,pq,signature,sign,569543.0,5267.4,"liboqs continuous benchmarking, run 2026-07-16 (x86_64 GitHub Actions runner); ops/sec estimated at 3.0 GHz"
+Falcon-512,pq,signature,verify,105899.0,28328.9,"liboqs continuous benchmarking, run 2026-07-16 (x86_64 GitHub Actions runner); ops/sec estimated at 3.0 GHz"
+SPHINCS+-128s,pq,signature,keygen,59969890.0,50.0,"liboqs continuous benchmarking, run 2026-01-27 (x86_64 GitHub Actions runner); ops/sec estimated at 3.0 GHz"
+SPHINCS+-128s,pq,signature,sign,455665169.0,6.6,"liboqs continuous benchmarking, run 2026-01-27 (x86_64 GitHub Actions runner); ops/sec estimated at 3.0 GHz"
+SPHINCS+-128s,pq,signature,verify,652207.0,4599.8,"liboqs continuous benchmarking, run 2026-01-27 (x86_64 GitHub Actions runner); ops/sec estimated at 3.0 GHz"

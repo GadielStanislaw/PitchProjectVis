@@ -1,0 +1,6 @@
+# PQC Readiness Monitor — Python 3.11+
+streamlit==1.59.2
+plotly==6.9.0
+pandas==3.0.3
+requests==2.34.2
+python-dotenv==1.2.2

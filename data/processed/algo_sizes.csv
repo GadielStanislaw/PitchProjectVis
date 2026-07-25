@@ -1,0 +1,7 @@
+algorithm,family,type,public_key_bytes,ciphertext_or_signature_bytes,source
+RSA-2048,classical,signature,256,256,"TODO-verify: modulus size; raw signature = 256 B; PKCS#1 v2.2 / RFC 8017"
+ECDSA-P256,classical,signature,64,64,"TODO-verify: raw x||y public key; raw r||s signature (DER encoding ~70-72 B); FIPS 186-5"
+ML-KEM-768,pq,KEM,1184,1088,"TODO-verify: FIPS 203 Table 3 (encapsulation key / ciphertext)"
+ML-DSA-65,pq,signature,1952,3309,"TODO-verify: FIPS 204 Table 2 (public key / signature)"
+Falcon-512,pq,signature,897,666,"TODO-verify: Falcon round-3 spec, padded signature format (FN-DSA draft pending)"
+SPHINCS+-128s,pq,signature,32,7856,"TODO-verify: FIPS 205 Table 9, SLH-DSA-SHA2-128s (public key / signature)"
